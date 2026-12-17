@@ -9,7 +9,8 @@ Ensimmäisessä harjoituksessa harjoittelin siivoamaan myyntidataa korruptoitune
 
 HARJOITUS 2
 
-Tekoälyavusteinen ohjelmointi ja testaus
+Tekoälyavusteinen ohjelmointi ja testaus:
+
 Kun koodi toimii ensimmäisessä harjoituksesa, ota tekoäly (VS Coden Copilot Chat, Ctrl + Alt + I) avuksi kahdessa ammattimaisessa työvaiheessa:
 
 Koodikatselmointi ja dokumentointi:
